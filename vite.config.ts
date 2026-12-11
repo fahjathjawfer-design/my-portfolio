@@ -5,8 +5,8 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    // Root base path for GitHub Pages user site repository: fahjathjawfer-design.github.io
-    base: '/',
+    // Base path for the my-portfolio GitHub Pages project site.
+    base: '/my-portfolio/',
     plugins: [react(), tailwindcss()],
     build: {
       outDir: 'dist',
