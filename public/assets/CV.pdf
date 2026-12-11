@@ -1,0 +1,96 @@
+%PDF-1.4
+1 0 obj
+<<
+  /Type /Catalog
+  /Pages 2 0 R
+>>
+endobj
+2 0 obj
+<<
+  /Type /Pages
+  /Kids [3 0 R]
+  /Count 1
+>>
+endobj
+3 0 obj
+<<
+  /Type /Page
+  /Parent 2 0 R
+  /MediaBox [0 0 612 792]
+  /Contents 4 0 R
+  /Resources <<
+    /Font <<
+      /F1 <<
+        /Type /Font
+        /Subtype /Type1
+        /BaseFont /Helvetica-Bold
+      >>
+      /F2 <<
+        /Type /Font
+        /Subtype /Type1
+        /BaseFont /Helvetica
+      >>
+    >>
+  >>
+>>
+endobj
+4 0 obj
+<<
+  /Length 1042
+>>
+stream
+BT
+/F1 22 Tf
+50 720 Td
+(Fahjath Jawfer) Tj
+/F2 13 Tf
+0 -26 Td
+(BICT \(Hons\) Undergraduate | Aspiring IT Professional) Tj
+0 -20 Td
+(Email: fahjathjawfer@gmail.com | LinkedIn: www.linkedin.com/in/fahjath-jawfer) Tj
+0 -18 Td
+(GitHub: https://github.com/fahjathjawfer-design/fj) Tj
+/F1 15 Tf
+0 -36 Td
+(Education) Tj
+/F2 11 Tf
+0 -20 Td
+(- Bachelor of Information and Communication Technology \(Honours\)) Tj
+0 -16 Td
+(  University of Vavuniya | Status: Currently Studying) Tj
+0 -20 Td
+(- Diploma in Human Resource Management | Binzo | Completed: 31 Dec 2025) Tj
+/F1 15 Tf
+0 -36 Td
+(Technical Skills) Tj
+/F2 11 Tf
+0 -20 Td
+(Languages: C#, Java, C++ | Web: HTML, CSS, JavaScript | Tools: Visual Studio, Figma) Tj
+/F1 15 Tf
+0 -36 Td
+(Projects) Tj
+/F2 11 Tf
+0 -20 Td
+(CafeScout - Cafe Data Exploration with Pandas \(Simulated Practice Dataset\)) Tj
+0 -16 Td
+(Skills: Python, pandas, Jupyter Notebook, Data Cleaning, Data Filtering, Data Sorting,) Tj
+0 -14 Td
+(Column Selection, Beginner Exploratory Data Analysis \(60 fictional cafe records\).) Tj
+ET
+endstream
+endobj
+xref
+0 5
+0000000000 65535 f 
+0000000009 00000 n 
+0000000062 00000 n 
+0000000125 00000 n 
+0000000456 00000 n 
+trailer
+<<
+  /Size 5
+  /Root 1 0 R
+>>
+startxref
+1552
+%%EOF
