@@ -188,6 +188,7 @@ const initPortfolio = () => {
   // --------------------------------------------------------------------------
   const openProjectModalBtns = document.querySelectorAll('.open-project-modal-btn');
   const projectModalClose = document.getElementById('projectModalClose');
+  const projectModalFooterClose = document.getElementById('projectModalFooterClose');
 
   const openProjectModal = () => {
     if (projectModal) {
@@ -212,6 +213,10 @@ const initPortfolio = () => {
 
   if (projectModalClose) {
     projectModalClose.addEventListener('click', closeProjectModal);
+  }
+
+  if (projectModalFooterClose) {
+    projectModalFooterClose.addEventListener('click', closeProjectModal);
   }
 
   if (projectModal) {
@@ -366,7 +371,7 @@ const initPortfolio = () => {
         formAlertMsg.appendChild(document.createElement('br'));
         const link = document.createElement('a');
         link.href = mailtoHref;
-        link.textContent = 'Open pre-filled message in your email app (fahjathjawfer@gmail.com)';
+        link.textContent = 'Open pre-filled message in your email app (fahjathjawfer01@gmail.com)';
         link.style.textDecoration = 'underline';
         link.style.fontWeight = '600';
         link.style.color = 'inherit';
@@ -382,7 +387,7 @@ const initPortfolio = () => {
     const buildMailtoHref = (name, email, subject, message) => {
       const mailSubject = encodeURIComponent(subject ? `[Portfolio] ${subject}` : `Portfolio Inquiry from ${name}`);
       const mailBody = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`);
-      return `mailto:fahjathjawfer@gmail.com?subject=${mailSubject}&body=${mailBody}`;
+      return `mailto:fahjathjawfer01@gmail.com?subject=${mailSubject}&body=${mailBody}`;
     };
 
     // Live validation on blur
@@ -428,7 +433,7 @@ const initPortfolio = () => {
         showFormAlert(
           'success',
           `Ready to send, ${nameVal}!`,
-          'Opening your email app with your pre-filled message to fahjathjawfer@gmail.com. If it does not open automatically, click the link below.',
+          'Opening your email app with your pre-filled message to fahjathjawfer01@gmail.com. If it does not open automatically, click the link below.',
           mailtoFallback
         );
         window.location.href = mailtoFallback;

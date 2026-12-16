@@ -1,96 +1,62 @@
 %PDF-1.4
 1 0 obj
-<<
-  /Type /Catalog
-  /Pages 2 0 R
->>
+<< /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<<
-  /Type /Pages
-  /Kids [3 0 R]
-  /Count 1
->>
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<<
-  /Type /Page
-  /Parent 2 0 R
-  /MediaBox [0 0 612 792]
-  /Contents 4 0 R
-  /Resources <<
-    /Font <<
-      /F1 <<
-        /Type /Font
-        /Subtype /Type1
-        /BaseFont /Helvetica-Bold
-      >>
-      /F2 <<
-        /Type /Font
-        /Subtype /Type1
-        /BaseFont /Helvetica
-      >>
-    >>
-  >>
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> /F2 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> >> >> >>
 endobj
 4 0 obj
-<<
-  /Length 1042
->>
+<< /Length 2930 >>
 stream
-BT
-/F1 22 Tf
-50 720 Td
-(Fahjath Jawfer) Tj
-/F2 13 Tf
-0 -26 Td
-(BICT \(Hons\) Undergraduate | Aspiring IT Professional) Tj
-0 -20 Td
-(Email: fahjathjawfer@gmail.com | LinkedIn: www.linkedin.com/in/fahjath-jawfer) Tj
-0 -18 Td
-(GitHub: https://github.com/fahjathjawfer-design/fj) Tj
-/F1 15 Tf
-0 -36 Td
-(Education) Tj
-/F2 11 Tf
-0 -20 Td
-(- Bachelor of Information and Communication Technology \(Honours\)) Tj
-0 -16 Td
-(  University of Vavuniya | Status: Currently Studying) Tj
-0 -20 Td
-(- Diploma in Human Resource Management | Binzo | Completed: 31 Dec 2025) Tj
-/F1 15 Tf
-0 -36 Td
-(Technical Skills) Tj
-/F2 11 Tf
-0 -20 Td
-(Languages: C#, Java, C++ | Web: HTML, CSS, JavaScript | Tools: Visual Studio, Figma) Tj
-/F1 15 Tf
-0 -36 Td
-(Projects) Tj
-/F2 11 Tf
-0 -20 Td
-(CafeScout - Cafe Data Exploration with Pandas \(Simulated Practice Dataset\)) Tj
-0 -16 Td
-(Skills: Python, pandas, Jupyter Notebook, Data Cleaning, Data Filtering, Data Sorting,) Tj
-0 -14 Td
-(Column Selection, Beginner Exploratory Data Analysis \(60 fictional cafe records\).) Tj
-ET
+BT /F1 20 Tf 50 742 Td (Fahjath Jawfer) Tj ET
+BT /F2 11.5 Tf 50 722 Td (BICT \(Hons\) Undergraduate | Data Analytics & Business Intelligence Enthusiast) Tj ET
+BT /F2 9.5 Tf 50 704 Td (Email: fahjathjawfer01@gmail.com  |  LinkedIn: www.linkedin.com/in/fahjath-jawfer) Tj ET
+BT /F2 9.5 Tf 50 690 Td (GitHub: https://github.com/fahjathjawfer-design) Tj ET
+0.65 0.71 0.63 RG 0.8 w 50 678 m 562 678 l S
+BT /F1 12 Tf 50 658 Td (Profile Summary) Tj ET
+BT /F2 10 Tf 50 641 Td (Bachelor of Information and Communication Technology \(Honours\) undergraduate at University of) Tj ET
+BT /F2 10 Tf 50 627 Td (Vavuniya with a strong interest in Data Analytics and Business Intelligence. Experienced in) Tj ET
+BT /F2 10 Tf 50 613 Td (Python, pandas, exploratory data analysis, database concepts, and structured programming.) Tj ET
+0.65 0.71 0.63 RG 0.8 w 50 600 m 562 600 l S
+BT /F1 12 Tf 50 580 Td (Education) Tj ET
+BT /F1 10.5 Tf 50 563 Td (Bachelor of Information and Communication Technology \(Honours\)) Tj ET
+BT /F2 10 Tf 50 549 Td (University of Vavuniya  |  Status: Currently Studying) Tj ET
+BT /F1 10.5 Tf 50 529 Td (Diploma in Human Resource Management) Tj ET
+BT /F2 10 Tf 50 515 Td (Binzo  |  Status: Completed \(December 31, 2025\)) Tj ET
+0.65 0.71 0.63 RG 0.8 w 50 502 m 562 502 l S
+BT /F1 12 Tf 50 482 Td (Technical Skills) Tj ET
+BT /F2 10 Tf 50 465 Td (Data & Analytics: Python, pandas, Jupyter Notebook, Exploratory Data Analysis, Data Cleaning,) Tj ET
+BT /F2 10 Tf 50 451 Td (  Data Filtering, Data Sorting, Column Selection, Relational Database Concepts) Tj ET
+BT /F2 10 Tf 50 435 Td (Programming & Web: C#, Java, C++, HTML, CSS, JavaScript) Tj ET
+BT /F2 10 Tf 50 421 Td (Tools & Soft Skills: Visual Studio, Figma, Communication, Teamwork, Problem Solving, Time Management) Tj ET
+0.65 0.71 0.63 RG 0.8 w 50 408 m 562 408 l S
+BT /F1 12 Tf 50 388 Td (Projects) Tj ET
+BT /F1 10.5 Tf 50 371 Td (CafeScout - Cafe Data Exploration with Pandas \(Simulated Practice Dataset\)) Tj ET
+BT /F2 10 Tf 50 357 Td (Explored 60 fictional cafe records in Python, pandas, and Jupyter Notebook: inspecting data,) Tj ET
+BT /F2 10 Tf 50 343 Td (checking missing values and duplicates, selecting columns, filtering rows, and sorting results.) Tj ET
+BT /F2 9.5 Tf 50 328 Td (GitHub: https://github.com/fahjathjawfer-design/cafescout-pandas-practice) Tj ET
+0.65 0.71 0.63 RG 0.8 w 50 315 m 562 315 l S
+BT /F1 12 Tf 50 295 Td (Certifications) Tj ET
+BT /F1 10 Tf 50 278 Td (Python for Beginners \(E-Certificate\)) Tj ET
+BT /F2 9.5 Tf 50 264 Td (CODL, University of Moratuwa, Sri Lanka  |  Issued: November 2, 2026  |  Code: 6XXh0dXIND) Tj ET
+BT /F1 10 Tf 50 245 Td (Python Programming \(E-Certificate\)) Tj ET
+BT /F2 9.5 Tf 50 231 Td (CODL, University of Moratuwa, Sri Lanka  |  Verification Code: U6YarhjaLG) Tj ET
+BT /F1 10 Tf 50 212 Td (Diploma in Human Resource Management) Tj ET
+BT /F2 9.5 Tf 50 198 Td (Binzo  |  Completed: December 31, 2025) Tj ET
 endstream
 endobj
 xref
 0 5
 0000000000 65535 f 
 0000000009 00000 n 
-0000000062 00000 n 
-0000000125 00000 n 
-0000000456 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000354 00000 n 
 trailer
-<<
-  /Size 5
-  /Root 1 0 R
->>
+<< /Size 5 /Root 1 0 R >>
 startxref
-1552
+3336
 %%EOF

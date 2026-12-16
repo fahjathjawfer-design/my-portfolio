@@ -15,7 +15,7 @@ All pages, images, CV PDF, and certificate PDFs are bundled as static files in `
 - `dist/assets/aistudio/` — Attached certificate PDFs (`Python for Beginners` and `Python Programming`)
 - `dist/.nojekyll` — Ensures GitHub Pages serves all static files directly
 
-> **Note on the Contact Form:** Because GitHub Pages hosts static files without a backend server, submitting the contact form validates the message in the browser and opens the visitor's email client (`mailto:fahjathjawfer@gmail.com`) with a pre-filled subject and body. No server or private API keys are required.
+> **Note on the Contact Form:** Because GitHub Pages hosts static files without a backend server, submitting the contact form validates the message in the browser and opens the visitor's email client (`mailto:fahjathjawfer01@gmail.com`) with a pre-filled subject and body. No server or private API keys are required.
 
 ---
 

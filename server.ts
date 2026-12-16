@@ -1,15 +1,15 @@
 import 'dotenv/config';
-import express, { Request, Response } from 'express';
+import express from 'express';
+import type { Request, Response } from 'express';
 import nodemailer from 'nodemailer';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { createServer as createViteServer } from 'vite';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 const PORT = Number(process.env.PORT) || 3000;
-const RECIPIENT_EMAIL = (process.env.CONTACT_TO_EMAIL || 'fahjathjawfer@gmail.com').trim();
+const RECIPIENT_EMAIL = (process.env.CONTACT_TO_EMAIL || 'fahjathjawfer01@gmail.com').trim();
 
 // Simple in-memory rate limiter for /api/contact (5 requests per 15 minutes per IP)
 const RATE_LIMIT_WINDOW_MS = 15 * 60 * 1000;
@@ -308,6 +308,7 @@ async function startServer() {
       res.sendFile(path.join(distDir, 'index.html'));
     });
   } else {
+    const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
       server: { middlewareMode: true },
       appType: 'mpa',
